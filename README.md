@@ -1,5 +1,9 @@
 # makefun-news-image-20261128
 
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/skipperchen0224/makefun-news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/skipperchen0224/makefun-news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
 MakeFun news-image-20261128 entry: sum up 28 November 2026 world news in one
 image — a 1024×1024 newspaper front page.
 
